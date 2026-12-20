@@ -1,0 +1,24 @@
+{
+  "name": "memo-randrum",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./electron/main.js",
+  "scripts": {
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.6.1",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
